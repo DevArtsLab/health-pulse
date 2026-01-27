@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+
+# Web demo
+web-demo/node_modules/
+web-demo/.next/
+web-demo/out/
+web-demo/.env.local
+web-demo/*.db
+web-demo/*.db-journal
+web-demo/drizzle/
+web-demo/.vercel
