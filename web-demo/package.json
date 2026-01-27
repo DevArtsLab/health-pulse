@@ -13,24 +13,26 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "@libsql/client": "^0.6.0",
-    "date-fns": "^3.2.0",
-    "drizzle-orm": "^0.30.0",
-    "lucide-react": "^0.303.0",
-    "next": "^14.2.28",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "recharts": "^2.10.3",
-    "zod": "^3.22.4"
+    "@libsql/client": "^0.17.0",
+    "date-fns": "^4.1.0",
+    "drizzle-orm": "^0.45.1",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.563.0",
+    "next": "^15.1.5",
+    "next-themes": "^0.4.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.4",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
-    "@types/react": "^18.2.45",
-    "@types/react-dom": "^18.2.18",
-    "autoprefixer": "^10.4.16",
-    "drizzle-kit": "^0.21.0",
-    "postcss": "^8.4.32",
-    "tailwindcss": "^3.4.0",
-    "typescript": "^5.3.3"
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "drizzle-kit": "^0.31.8",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.7.2"
   }
 }
