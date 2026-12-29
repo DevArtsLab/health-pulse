@@ -62,13 +62,13 @@ echo "✅ .env.local updated!"
 # Push schema to database
 echo ""
 echo "📋 Pushing database schema..."
-npm run db:push
+pnpm db:push
 
 echo ""
 echo "✅ Setup complete!"
 echo ""
 echo "📝 Next steps:"
-echo "   1. Run 'npm run dev' to start the development server"
+echo "   1. Run 'pnpm dev' to start the development server"
 echo "   2. Visit http://localhost:3000/api/seed to seed the database"
 echo "   3. For Vercel deployment, add these environment variables:"
 echo ""
