@@ -24,7 +24,7 @@ export default function Home() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetchData()
+    void fetchData()
   }, [])
 
   const fetchData = async () => {
