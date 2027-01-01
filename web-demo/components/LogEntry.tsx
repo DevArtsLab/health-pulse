@@ -143,7 +143,7 @@ export default function LogEntry({ symptoms, treatments, onSubmit }: LogEntryPro
             min="1"
             max="10"
             value={wellbeing}
-            onChange={(e) => setWellbeing(parseInt(e.target.value))}
+            onChange={(e) => setWellbeing(Number.parseInt(e.target.value))}
             className="w-full h-3 bg-gray-200 dark:bg-gray-700 rounded-full appearance-none cursor-pointer accent-primary-500"
           />
           
@@ -207,7 +207,7 @@ export default function LogEntry({ symptoms, treatments, onSubmit }: LogEntryPro
                       min="1"
                       max="10"
                       value={s.severity}
-                      onChange={(e) => updateSymptomSeverity(s.symptomId, parseInt(e.target.value))}
+                      onChange={(e) => updateSymptomSeverity(s.symptomId, Number.parseInt(e.target.value))}
                       className="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full appearance-none cursor-pointer accent-orange-500"
                     />
                     <span className="text-sm font-medium text-orange-500 w-8">{s.severity}</span>
@@ -283,7 +283,7 @@ export default function LogEntry({ symptoms, treatments, onSubmit }: LogEntryPro
                       min="1"
                       max="10"
                       value={t.effectiveness || 5}
-                      onChange={(e) => updateTreatmentEffectiveness(t.treatmentId, parseInt(e.target.value))}
+                      onChange={(e) => updateTreatmentEffectiveness(t.treatmentId, Number.parseInt(e.target.value))}
                       className="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full appearance-none cursor-pointer accent-green-500"
                     />
                     <span className="text-sm font-medium text-green-500 w-8">{t.effectiveness || '-'}</span>
