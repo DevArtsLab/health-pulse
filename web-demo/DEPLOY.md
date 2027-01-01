@@ -49,7 +49,7 @@ TURSO_AUTH_TOKEN=your-token-here
 
 Then push the schema:
 ```bash
-npm run db:push
+pnpm db:push
 ```
 
 ## Step 3: Deploy to Vercel
@@ -58,7 +58,7 @@ npm run db:push
 
 1. **Install Vercel CLI:**
    ```bash
-   npm i -g vercel
+   pnpm i -g vercel
    ```
 
 2. **Login:**
@@ -121,20 +121,20 @@ curl -X POST https://your-app.vercel.app/api/seed
 - Check Vercel environment variables are set for Production
 
 ### Build errors
-- Run `npm run build` locally to check for issues
+- Run `pnpm build` locally to check for issues
 - Ensure all dependencies are in `package.json`
 
 ## Local Development
 
 ```bash
 # Install dependencies
-npm install
+pnpm install
 
 # Push schema to local SQLite
-npm run db:push
+pnpm db:push
 
 # Start dev server
-npm run dev
+pnpm dev
 
 # Seed database
 curl -X POST http://localhost:3000/api/seed

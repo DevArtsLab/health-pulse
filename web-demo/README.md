@@ -52,7 +52,7 @@ A modern, full-stack health tracking web application built with Next.js 15, Reac
 
 ### Prerequisites
 - Node.js 18+ 
-- npm or yarn
+- pnpm
 - Turso CLI (for database setup)
 
 ### Setup
@@ -65,7 +65,7 @@ cd HealthPulse/web-demo
 
 2. **Install dependencies**
 ```bash
-npm install
+pnpm install
 ```
 
 3. **Set up Turso database**
@@ -89,12 +89,12 @@ TURSO_AUTH_TOKEN=your-auth-token
 
 5. **Push database schema**
 ```bash
-npm run db:push
+pnpm db:push
 ```
 
 6. **Start development server**
 ```bash
-npm run dev
+pnpm dev
 ```
 
 7. **Seed the database**
@@ -108,14 +108,14 @@ curl -X POST http://localhost:3000/api/seed
 ### Available Scripts
 
 ```bash
-npm run dev          # Start development server
-npm run build        # Build for production
-npm run start        # Start production server
-npm run lint         # Run ESLint
+pnpm dev          # Start development server
+pnpm build        # Build for production
+pnpm start        # Start production server
+pnpm lint         # Run ESLint
 
-npm run db:push      # Push schema to database
-npm run db:generate  # Generate migrations
-npm run db:studio    # Open Drizzle Studio
+pnpm db:push      # Push schema to database
+pnpm db:generate  # Generate migrations
+pnpm db:studio    # Open Drizzle Studio
 ```
 
 ### Project Structure
@@ -235,15 +235,15 @@ echo $TURSO_DATABASE_URL
 echo $TURSO_AUTH_TOKEN
 
 # Test connection
-npm run db:push
+pnpm db:push
 ```
 
 ### Build Errors
 ```bash
 # Clear cache and rebuild
 rm -rf .next node_modules
-npm install
-npm run build
+pnpm install
+pnpm build
 ```
 
 ### Vercel Deployment Issues
